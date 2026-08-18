@@ -1,0 +1,11 @@
+[project]
+name = "memnora"
+version = "0.1.0"
+description = "Application-independent digital operator"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.34,<1.0",
+  "websockets>=14,<16",
+  "pydantic>=2.0,<3.0",
+]
